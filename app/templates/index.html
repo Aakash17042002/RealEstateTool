@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Real Estate AI Assistant</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <div class="logo-icon">🏠</div>
+                <h2>EstateAI</h2>
+            </div>
+
+            <div class="sidebar-content">
+
+                <h3>Knowledge Base</h3>
+
+                <p class="sidebar-description">
+                    Add real estate websites to build your AI knowledge base.
+                </p>
+
+                <textarea
+                    id="urlInput"
+                    placeholder="Enter website URLs (one per line)&#10;&#10;https://example.com"
+                ></textarea>
+
+                <button id="processBtn" class="process-btn">
+                    Process Websites
+                </button>
+
+                <div id="processStatus" class="process-status"></div>
+
+            </div>
+
+            <div class="sidebar-footer">
+                <span class="status-dot"></span>
+                AI Assistant Ready
+            </div>
+
+        </aside>
+
+
+        <!-- Main Chat Area -->
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <h1>Real Estate Research Assistant</h1>
+                    <p>Ask questions about your uploaded websites</p>
+                </div>
+
+                <div class="model-badge">
+                    <span class="status-dot"></span>
+                    Groq AI
+                </div>
+            </header>
+
+
+            <!-- Chat Messages -->
+            <section id="chatMessages" class="chat-messages">
+
+                <div class="welcome-message">
+
+                    <div class="welcome-icon">🏡</div>
+
+                    <h2>Welcome to EstateAI!</h2>
+
+                    <p>
+                        Your intelligent real estate research assistant.
+                        Process websites and ask questions to get
+                        AI-powered answers with sources.
+                    </p>
+
+                    <div class="suggestions">
+
+                        <button class="suggestion-btn"
+                            data-question="What is the current mortgage interest rate?">
+                            Current mortgage rates
+                        </button>
+
+                        <button class="suggestion-btn"
+                            data-question="Explain the factors affecting the real estate market.">
+                            Real estate market factors
+                        </button>
+
+                        <button class="suggestion-btn"
+                            data-question="What should I consider before buying a property?">
+                            Property buying advice
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Chat Input -->
+            <footer class="chat-footer">
+
+                <div class="chat-input-container">
+
+                    <input
+                        type="text"
+                        id="questionInput"
+                        placeholder="Ask anything about real estate..."
+                        autocomplete="off"
+                    >
+
+                    <button id="sendBtn" class="send-btn">
+                        Send ➤
+                    </button>
+
+                </div>
+
+                <p class="footer-note">
+                    AI-generated responses may contain inaccuracies.
+                    Verify important information with original sources.
+                </p>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>

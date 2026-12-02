@@ -1,0 +1,22 @@
+
+# Environment and secrets
+.env
+.env.*
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# IDE
+.idea/
+.vscode/
+
+# ChromaDB local data
+resources/vectorstore_fresh/
+chroma_test_db/
+
+# Logs and cache
+*.log
+.pytest_cache/
